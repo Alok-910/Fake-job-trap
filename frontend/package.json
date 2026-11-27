@@ -1,0 +1,33 @@
+{
+  "name": "fake-job-trap-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:public": "tsc --noEmit -p tsconfig.public.json && vite build --config vite.public.config.ts",
+    "test": "vitest run",
+    "e2e:fixtures": "node e2e/generate-fixtures.mjs",
+    "test:e2e": "pnpm run e2e:fixtures && playwright test",
+    "test:e2e:ui": "pnpm run e2e:fixtures && playwright test --ui",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.0",
+    "@testing-library/user-event": "14.6.1",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.3.0",
+    "jsdom": "27.2.0",
+    "typescript": "5.9.3",
+    "vite": "8.3.8",
+    "vitest": "4.1.12"
+  }
+}

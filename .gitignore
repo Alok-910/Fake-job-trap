@@ -1,0 +1,55 @@
+# Keep acquired datasets and generated ML artifacts out of version control.
+data/raw/*
+!data/raw/README.md
+data/interim/*
+data/processed/*
+models/checkpoints/*
+*.keras
+*.h5
+*.weights.h5
+
+# Local Python virtual environment
+.venv/
+.venv-gpu/
+.venv-render-cpu/
+models/*.pt
+models/vocabulary.json
+models/model_config.json
+models/label_mapping.json
+models/training_history.json
+models/evaluation_metrics.json
+reports/model/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# Local environment files, credentials, logs, and editor/OS noise
+**/.env
+**/.env.*
+!**/.env.example
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db
+
+# Frontend dependencies and generated build output
+frontend/node_modules/
+frontend/dist/
+frontend/dist-public/
+frontend/.env.local
+frontend/*.tsbuildinfo
+frontend/test-results/
+frontend/playwright-report/
+npm-debug.log*
+pnpm-debug.log*
+
+# Do not commit any dataset or model material, including files added later.
+data/
+models/
